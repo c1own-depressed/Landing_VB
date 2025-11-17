@@ -1,0 +1,24 @@
+# Локальні залежності
+node_modules/
+
+# Файли збірки (Vite за замовчуванням)
+dist/
+
+# Файли логів
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Файли середовища. ДУЖЕ ВАЖЛИВО!
+# Вони містять ваші API ключі та паролі
+.env
+.env.local
+.env.*.local
+
+# Кеш
+.npm/
+.yarn/cache
+.yarn/plugnplay
+.yarn/unplugged
+.pnp.*
